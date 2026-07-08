@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">This is a survey form asking for your favorite website.</p>
+
+    <form id="survey-form">
+        
+      <section>
+        <label id="name-label">
+            <input
+             id="name"
+             type="text" 
+             placeholder="Enter your name" required/>
+        </label>
+
+        <label id="email-label">
+            <input
+             id="email"
+             type="email"
+             placeholder="Enter your email" required/>
+        </label>
+
+        <label id="number-label">
+            <input
+             id="number"
+             type="number"
+             min="3" 
+             max="100"
+             placeholder="Age"
+             required/>
+        </label>
+    </section>
+
+    <section>
+        <br>
+        <label id="dropdown-label" for="dropdown">Select a website:</label>
+
+        <select id="dropdown" name="favorite-site">
+            <option value="" disabled selected></option>
+            <option value="google">Google</option>
+            <option value="safari">Safari</option>
+            <option value="bing">Bing</option>
+        </select>
+    </section>
+
+    <section>
+        <p>What do you do on your favorite site? (Select all that apply)</p>
+        
+        <label for="videos">
+            <input
+             id="videos" 
+             type="checkbox" 
+             name="activities"
+             value="videos"/> Watch videos
+        </label>
+
+         <label>
+            <input
+             id="coding" 
+             type="checkbox" 
+             name="activities" 
+             value="coding"/> Coding / Learning
+        </label>
+    
+         <label>
+            <input
+             id="articles" 
+             type="checkbox"
+             name="activities" value="articles"/>Reading
+        </label>
+    </section>
+
+    <section>
+        <p>Would you recommend this survey?</p>
+         <label for="recommend-yes">
+            <input 
+            type="radio" 
+            id="recommend-yes" name="recommend" 
+            value="yes"/>Yes
+        </label>
+
+        <label>
+            <input
+             type="radio" 
+             id="recommend-no" name="recommend" 
+             value="no"/>No
+        </label>
+    </section>
+
+    <section> 
+        <br> 
+        <label for="information">Additional Information:</label>
+        <br>
+        <textarea 
+            id="information"
+            cols="45"
+            rows="7"
+            value="information">
+        </textarea>
+        <br>
+        <button id="submit" type="submit">sumbit all the inputs</button>
+    </section>
+    </form>
+  </body>
+</html>
